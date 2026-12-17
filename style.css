@@ -1,0 +1,590 @@
+/* Mustika Pundharika Bodhi Vijjayanti*/
+/*2423024*/
+
+/* WARNA UTAMA */
+:root {
+    --krem: #fffbe0;
+    --marun: #850000;
+    --marun-gelap: #650000;
+    --teks: #651313;
+}
+
+/* PENGATURAN DASAR */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Nunito', sans-serif;
+    background-color: var(--krem);
+    color: var(--teks);
+    line-height: 1.5;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+/* HEADER */
+header {
+    min-height: 70px;
+    padding: 18px 5%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: var(--krem);
+}
+
+header h2 {
+    display: none;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+nav a {
+    color: var(--teks);
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 900;
+}
+
+nav a:hover {
+    color: var(--marun);
+}
+
+/* HERO */
+.hero {
+    padding: 20px 6% 25px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 45px;
+    background-color: var(--krem);
+}
+
+.hero > div {
+    flex: 1;
+}
+
+.hero h1 {
+    color: var(--marun);
+    font-family: 'Fredoka', sans-serif;
+    font-size: 38px;
+    line-height: 1.08;
+    margin-bottom: 12px;
+}
+
+.hero p {
+    max-width: 600px;
+    font-size: 14px;
+    margin-bottom: 14px;
+}
+
+.hero img {
+    width: 270px;
+    height: 230px;
+    object-fit: cover;
+    border-radius: 20px;
+}
+
+/* TOMBOL */
+.tombol {
+    display: inline-block;
+    padding: 10px 25px;
+    border-radius: 30px;
+    background-color: var(--marun);
+    color: var(--krem);
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 900;
+    transition: 0.3s;
+}
+
+.tombol:hover {
+    background-color: var(--marun-gelap);
+    transform: translateY(-2px);
+}
+
+/* TENTANG SAYA */
+.tentang {
+    padding: 15px 6% 25px;
+    display: flex;
+    align-items: center;
+    gap: 35px;
+    background-color: var(--krem);
+}
+
+.tentang img {
+    width: 270px;
+    height: 230px;
+    object-fit: cover;
+    border-radius: 20px;
+}
+
+.tentang div {
+    flex: 1;
+}
+
+.tentang h2 {
+    color: var(--marun);
+    font-family: 'Fredoka', sans-serif;
+    font-size: 31px;
+    line-height: 1.1;
+    margin: 3px 0 8px;
+}
+
+.tentang div p {
+    font-size: 14px;
+}
+
+/* PENGALAMAN, KEAHLIAN, PENDIDIKAN */
+.informasi {
+    padding: 20px 7% 25px;
+    border-top: 2px solid var(--marun);
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    text-align: center;
+    background-color: var(--krem);
+}
+
+.informasi h3 {
+    width: 180px;
+    max-width: 100%;
+    margin: 0 auto 10px;
+    padding: 8px;
+    border-radius: 30px;
+    background-color: var(--marun);
+    color: var(--krem);
+    font-size: 14px;
+}
+
+.informasi p {
+    font-size: 12px;
+    margin: 3px 0;
+}
+
+.informasi b {
+    font-size: 13px;
+}
+
+/* BAGIAN KARYA */
+.karya {
+    text-align: center;
+    background-color: var(--krem);
+}
+
+/* JUDUL GAYA KREATIF */
+.karya > h2:first-child {
+    padding: 12px 10px 0;
+    background-color: var(--marun);
+    color: var(--krem);
+    font-family: 'Fredoka', sans-serif;
+    font-size: 30px;
+}
+
+/* GAYA KREATIF */
+.gaya {
+    min-height: 280px;
+    padding: 10px 5% 30px;
+    background-color: var(--marun);
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+    align-items: center;
+    justify-items: center;
+    gap: 15px;
+}
+
+.gaya span {
+    width: 100%;
+    max-width: 220px;
+    padding: 14px 12px;
+    border-radius: 40px;
+    background-color: var(--krem);
+    color: var(--marun);
+    font-size: 16px;
+    font-weight: 900;
+}
+
+.gaya img {
+    width: 220px;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 20px;
+    grid-column: 2;
+    grid-row: 1 / 3;
+}
+
+.gaya span:nth-of-type(1) {
+    grid-column: 1;
+    grid-row: 1;
+}
+
+.gaya span:nth-of-type(2) {
+    grid-column: 1;
+    grid-row: 2;
+}
+
+.gaya span:nth-of-type(3) {
+    grid-column: 3;
+    grid-row: 1;
+}
+
+.gaya span:nth-of-type(4) {
+    grid-column: 3;
+    grid-row: 2;
+}
+
+/* JUDUL KARYA SAYA */
+.karya > h2:nth-of-type(2) {
+    padding-top: 8px;
+    border-top: 3px solid var(--marun);
+    color: var(--marun);
+    font-family: 'Fredoka', sans-serif;
+    font-size: 30px;
+}
+
+.deskripsi {
+    padding: 0 15px 10px;
+    font-size: 14px;
+}
+
+/* SUBJUDUL POSTER DAN MEDIA SOSIAL */
+.karya > h3 {
+    padding: 8px;
+    border-top: 2px solid var(--marun);
+    border-bottom: 2px solid var(--marun);
+    font-size: 14px;
+}
+
+/* SUSUNAN KARTU KARYA */
+.kartu-karya {
+    padding: 22px 5%;
+    display: grid;
+    gap: 15px;
+    align-items: center;
+    background-color: var(--krem);
+}
+
+.kartu {
+    overflow: hidden;
+    padding: 7px;
+    border-radius: 19px;
+    background-color: var(--marun);
+    color: var(--krem);
+    transition: 0.3s;
+}
+
+.kartu:hover {
+    transform: translateY(-4px);
+}
+
+.kartu p {
+    padding: 7px 4px 3px;
+    font-size: 12px;
+    line-height: 1.3;
+    text-align: center;
+}
+
+/* DESAIN POSTER */
+.poster-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.poster-grid .kartu img {
+    width: 100%;
+    aspect-ratio: 3 / 4;
+    object-fit: contain;
+    object-position: center;
+    background-color: var(--marun);
+    border-radius: 13px;
+}
+
+/* DESAIN MEDIA SOSIAL */
+.sosial-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.sosial-grid .kartu img {
+    width: 100%;
+    height: 180px;
+    object-fit: contain;
+    object-position: center;
+    border-radius: 13px;
+}
+
+/* =====================================
+   KONTAK - BAGIAN ATAS WARNA MARUN
+   ===================================== */
+
+.kontak {
+    width: 100%;
+    text-align: center;
+}
+
+.ajakan {
+    background-color: var(--marun);
+    color: var(--krem);
+    padding: 40px 20px 28px;
+}
+
+.ajakan h2 {
+    font-family: 'Fredoka', sans-serif;
+    font-size: 30px;
+    line-height: 1.15;
+    text-transform: uppercase;
+    margin-bottom: 22px;
+}
+
+.ajakan p {
+    max-width: 500px;
+    margin: 0 auto 25px;
+    font-size: 15px;
+    line-height: 1.45;
+}
+
+.ajakan .tombol {
+    display: inline-block;
+    background-color: var(--krem);
+    color: var(--marun);
+    padding: 13px 30px;
+    border-radius: 30px;
+    font-size: 14px;
+    font-weight: 900;
+    text-decoration: none;
+}
+
+/* =====================================
+   KONTAK - BAGIAN BAWAH WARNA KREM
+   ===================================== */
+
+.temukan {
+    background-color: var(--krem);
+    color: var(--marun);
+    padding: 20px 20px 55px;
+}
+
+.temukan h2 {
+    font-family: 'Fredoka', sans-serif;
+    font-size: 30px;
+    text-transform: uppercase;
+    margin-bottom: 12px;
+}
+
+.temukan > p {
+    font-size: 15px;
+    margin-bottom: 12px;
+}
+
+.temukan > p a {
+    display: inline-block;
+    width: 285px;
+    max-width: 90%;
+    padding: 10px 15px;
+    margin-top: 3px;
+    border-radius: 30px;
+    background-color: var(--marun);
+    color: var(--krem);
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 900;
+    transition: 0.3s;
+}
+
+.temukan > p a:hover {
+    background-color: var(--marun-gelap);
+}
+
+.temukan footer {
+    padding-top: 15px;
+    color: var(--teks);
+    font-size: 14px;
+}
+
+/* =====================================
+   TAMPILAN TABLET
+   ===================================== */
+
+@media (max-width: 900px) {
+
+    .hero img,
+    .tentang img {
+        width: 220px;
+        height: 210px;
+    }
+
+    .poster-grid .kartu img {
+        height: auto;
+    }
+
+    .sosial-grid .kartu img {
+        height: 160px;
+    }
+}
+
+/* =====================================
+   TAMPILAN HANDPHONE
+   ===================================== */
+
+@media (max-width: 600px) {
+
+    /* HEADER */
+    header {
+        padding: 17px 10px;
+    }
+
+    nav {
+        gap: 13px;
+    }
+
+    nav a {
+        font-size: 12px;
+    }
+
+    /* HERO */
+    .hero {
+        padding: 25px 7%;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 20px;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+
+    .hero img {
+        width: 100%;
+        height: 220px;
+    }
+
+    /* TENTANG */
+    .tentang {
+        padding: 20px 7% 30px;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 18px;
+    }
+
+    .tentang img {
+        width: 100%;
+        height: 220px;
+    }
+
+    .tentang h2 {
+        font-size: 27px;
+    }
+
+    /* INFORMASI */
+    .informasi {
+        grid-template-columns: 1fr;
+        gap: 22px;
+        padding: 25px 5%;
+    }
+
+    /* GAYA KREATIF */
+    .gaya {
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: auto auto auto;
+        gap: 13px;
+        padding: 20px 5%;
+    }
+
+    .gaya img {
+        grid-column: 1 / 3;
+        grid-row: 1;
+        width: 75%;
+        height: 220px;
+    }
+
+    .gaya span {
+        font-size: 13px;
+        padding: 12px 7px;
+    }
+
+    .gaya span:nth-of-type(1) {
+        grid-column: 1;
+        grid-row: 2;
+    }
+
+    .gaya span:nth-of-type(2) {
+        grid-column: 2;
+        grid-row: 2;
+    }
+
+    .gaya span:nth-of-type(3) {
+        grid-column: 1;
+        grid-row: 3;
+    }
+
+    .gaya span:nth-of-type(4) {
+        grid-column: 2;
+        grid-row: 3;
+    }
+
+    /* POSTER */
+    .poster-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+        padding: 18px 5%;
+    }
+
+    .poster-grid .kartu img {
+        width: 100%;
+        aspect-ratio: 3 / 4;
+        height: auto;
+        object-fit: contain;
+    }
+
+    /* MEDIA SOSIAL */
+    .sosial-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+        padding: 18px 5%;
+    }
+
+    .sosial-grid .kartu img {
+        height: 175px;
+        object-fit: contain;
+    }
+
+    .kartu p {
+        font-size: 11px;
+    }
+
+    /* KONTAK ATAS */
+    .ajakan {
+        padding: 35px 18px 28px;
+    }
+
+    .ajakan h2 {
+        font-size: 26px;
+    }
+
+    /* KONTAK BAWAH */
+    .temukan {
+        padding: 22px 15px 45px;
+    }
+
+    .temukan h2 {
+        font-size: 26px;
+    }
+
+    .temukan > p a {
+        width: 285px;
+    }
+}
